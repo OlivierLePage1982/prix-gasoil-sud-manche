@@ -17,7 +17,7 @@ function showStatus(message, loading = false) {
 
 function hideStatus() {
   statusEl.hidden = true;
-  statusEl.style.display = "";
+  statusEl.style.display = "none";
 }
 
 function priceColor(price, ranges) {
