@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25282c">
+  <title>Prix du gasoil - Sud-Manche</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Prix du gasoil - Sud-Manche</h1>
+      <button id="refresh" class="refresh" type="button">↻ Actualiser</button>
+    </header>
+
+    <p id="notice" class="notice" hidden></p>
+    <section id="status" class="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <span>Chargement des prix…</span>
+    </section>
+    <section id="stations" class="stations" aria-live="polite"></section>
+    <p class="source">Prix du gazole · Source : données publiques du gouvernement</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

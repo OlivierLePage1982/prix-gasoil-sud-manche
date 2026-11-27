@@ -1,0 +1,48 @@
+{
+  "stations": [
+    {
+      "id": "50220002",
+      "name": "Carrefour Market Ducey"
+    },
+    {
+      "id": "50240003",
+      "name": "Aire du Mont-Saint-Michel A84"
+    },
+    {
+      "id": "50220003",
+      "name": "Pontaubault"
+    },
+    {
+      "id": "50540001",
+      "name": "Garage Pelchat"
+    },
+    {
+      "id": "50300001",
+      "name": "Carrefour Avranches"
+    },
+    {
+      "id": "50300002",
+      "name": "Total Citroën Avranches"
+    },
+    {
+      "id": "50300005",
+      "name": "Intermarché Avranches"
+    },
+    {
+      "id": "50304001",
+      "name": "Leclerc Avranches"
+    },
+    {
+      "id": "50300004",
+      "name": "Carrefour Market Avranches"
+    },
+    {
+      "id": "50300006",
+      "name": "TotalEnergies Ponts"
+    },
+    {
+      "id": "50240001",
+      "name": "Super U Saint-James"
+    }
+  ]
+}
