@@ -65,3 +65,12 @@ h1 span {
   .station-name { font-size: .92rem; }
   .price { min-width: 82px; font-size: .95rem; }
 }
+.updated.fresh {
+  color: #a5d6a7;
+}
+.updated.aging {
+  color: #ffb74d;
+}
+.updated.stale {
+  color: #ef7777;
+}
