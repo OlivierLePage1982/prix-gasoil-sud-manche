@@ -46,6 +46,17 @@ function formatDate(value) {
   }).format(date);
 }
 
+function dateFreshness(value) {
+  if (!value) return "stale";
+
+  const age = Date.now() - new Date(value).getTime();
+  const hours = age / (1000 * 60 * 60);
+
+  if (hours < 24) return "fresh";
+  if (hours < 72) return "aging";
+  return "stale";
+}
+
 function isOutage(record) {
   return Boolean(record.gazole_rupture_type);
 }
@@ -104,7 +115,7 @@ function renderStations(stations, records, colors) {
 
     if (row.record?.gazole_maj) {
       const updated = document.createElement("span");
-      updated.className = "updated";
+      updated.className = "updated " + dateFreshness(row.record.gazole_maj);
       updated.textContent = formatDate(row.record.gazole_maj);
       name.appendChild(updated);
     }
